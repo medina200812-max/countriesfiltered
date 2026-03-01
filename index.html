@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>REST Countries API - Frontend Mentor</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body class="light-mode">
+    <header>
+      <div class="container navbar">
+        <h1>Where in the world?</h1>
+        <button id="theme-toggle">
+          <i class="fa-regular fa-moon"></i>
+          <span>Dark Mode</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="controls">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input
+            type="text"
+            id="search"
+            placeholder="Search for a country..."
+          />
+        </div>
+
+        <div class="filter-box">
+          <select id="region-filter">
+            <option value="">Filter by Region</option>
+            <option value="Africa">Africa</option>
+            <option value="Americas">Americas</option>
+            <option value="Asia">Asia</option>
+            <option value="Europe">Europe</option>
+            <option value="Oceania">Oceania</option>
+          </select>
+        </div>
+      </section>
+
+      <section id="countries-grid" class="countries-grid">
+        <p class="loading">Loading countries...</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
